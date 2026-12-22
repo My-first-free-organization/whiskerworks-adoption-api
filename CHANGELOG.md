@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- adoption improvements batch 3
+## Sprint 5045 (2026-12-22 18:06)
+- tunnel: cart service hardening
+- Retry policy aligned with platform defaults
